@@ -1,6 +1,9 @@
 package com.examly.springapp.model;
 
-import jakarta.persistence.*;
+import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.Id;
 
 @Entity
 public class Customer {
@@ -27,4 +30,5 @@ public class Customer {
     public void setAddress(String address) { this.address = address; }
     public Double getCreditScore() { return creditScore; }
     public void setCreditScore(Double creditScore) { this.creditScore = creditScore; }
+    
 }
